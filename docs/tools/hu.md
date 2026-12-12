@@ -22,7 +22,7 @@ Releases publish the `hu` binary **and** the reference plugins. See [Installing 
 |---|---|
 | `hu-<ver>-x86_64-unknown-linux-gnu.tar.gz` | `hu` binary, Linux x86_64 |
 | `hu-<ver>-aarch64-unknown-linux-gnu.tar.gz` | `hu` binary, Linux aarch64 |
-| `hu-<ver>-aarch64-apple-darwin.tar.gz` | `hu` binary, macOS aarch64 — built by the release job; CI checks on every PR that it packages and reports its version, but no macOS release has been cut yet |
+| `hu-<ver>-aarch64-apple-darwin.tar.gz` | `hu` binary, macOS aarch64 |
 | `hu_meter-<ver>.wasm`, `hu_monitor-<ver>.wasm` | the reference plugins (`wasm32-wasip2`, platform-independent) |
 | `hu-plugins-<ver>.tar.gz` | both plugins, for offline install |
 | `hu-plugins-<ver>.json` | release index — what `hu plugin install <name>` resolves a name against |

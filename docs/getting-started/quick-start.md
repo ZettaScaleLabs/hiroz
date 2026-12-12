@@ -9,7 +9,7 @@ Pre-built artifacts are available on the [Releases page](https://github.com/Zett
 
 | Artifact | Use case | Install |
 |---|---|---|
-| `hu` binary | Monitor and introspect any ROS 2 / hiroz system | Forthcoming — not yet a release artifact; [build from source](../tools/hu.md#installation) |
+| `hu` binary | Monitor and introspect any ROS 2 / hiroz system | [Installing hu](../tools/hu-install.md) |
 | `hiroz_py` Python wheel | Python pub/sub & services | [Python quick start](../bindings/python-quick-start.md) |
 | `libhiroz` Go library | Go pub/sub & services | [Go quick start](../bindings/go-quick-start.md) |
 
@@ -46,6 +46,8 @@ cd hiroz
 ### Start the Eclipse Zenoh Router
 
 The router is a lightweight process that lets nodes find each other — think of it as the matchmaker between publishers and subscribers. Keep it running in its own terminal for the entire session.
+
+The command below uses `hu`. Install it from a release with [Installing hu](../tools/hu-install.md), or run it straight from the repository you just cloned by replacing `hu` with `cargo run -p hiroz-union --`.
 
 **Terminal 1 — Start the Router:**
 
