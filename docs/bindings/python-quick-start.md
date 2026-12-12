@@ -12,24 +12,24 @@ Get a Python publisher and subscriber running in five minutes. No Rust or ROS 2 
 
 ### Option A — Pre-built wheel (recommended)
 
-Go to the [Releases page](https://github.com/ZettaScaleLabs/hiroz/releases), find the latest release, and substitute `<version>` below. Pick the tab for your ROS 2 distro — if you are new to hiroz and have no ROS 2 install, choose **Jazzy**.
+Go to the [Releases page](https://github.com/ZettaScaleLabs/hiroz/releases), find the latest release, and substitute its version number without the leading `v` for `<version>` below (e.g. `0.2.1` for release `v0.2.1`). Pick the tab for your ROS 2 distro — if you are new to hiroz and have no ROS 2 install, choose **Jazzy**.
 
 === "Jazzy / Kilted / Lyrical / Rolling"
 
     ```bash
-    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_msgs_py-<version>-py3-none-any.whl
-    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_py-<version>-0jazzy-cp311-abi3-linux_x86_64.whl
+    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_msgs_py-<version>-py3-none-any.whl
+    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_py-<version>-0jazzy-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
     ```
 
 === "Humble"
 
     ```bash
-    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_msgs_py-<version>-py3-none-any.whl
-    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_py-<version>-0humble-cp311-abi3-linux_x86_64.whl
+    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_msgs_py-<version>-py3-none-any.whl
+    pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_py-<version>-0humble-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
     ```
 
 !!! tip
-    On **aarch64 Linux** (e.g. Raspberry Pi) replace `linux_x86_64` with `linux_aarch64`. On **macOS Apple Silicon** use `macosx_11_0_arm64`.
+    On **aarch64 Linux** (e.g. Raspberry Pi) replace `manylinux_2_17_x86_64.manylinux2014_x86_64` with `manylinux_2_17_aarch64.manylinux2014_aarch64`. On **macOS Apple Silicon** use `macosx_11_0_arm64`.
 
 ### Option B — Build from source
 

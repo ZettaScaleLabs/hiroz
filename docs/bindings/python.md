@@ -13,20 +13,20 @@
 Pre-built wheels are available for Linux (x86_64, aarch64) and macOS (aarch64),
 Python 3.11+. No Rust toolchain required.
 
-Pick a release version from the [Releases page](https://github.com/ZettaScaleLabs/hiroz/releases) and substitute `<version>` below (e.g. `v0.2.1`).
+Pick a release version from the [Releases page](https://github.com/ZettaScaleLabs/hiroz/releases) and substitute its version number without the leading `v` for `<version>` below (e.g. `0.2.1` for release `v0.2.1`).
 
 **Jazzy / Kilted / Lyrical / Rolling:**
 
 ```bash
-pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_msgs_py-<version>-py3-none-any.whl
-pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_py-<version>-0jazzy-cp311-abi3-linux_x86_64.whl
+pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_msgs_py-<version>-py3-none-any.whl
+pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_py-<version>-0jazzy-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
 ```
 
 **Humble:**
 
 ```bash
-pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_msgs_py-<version>-py3-none-any.whl
-pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/<version>/hiroz_py-<version>-0humble-cp311-abi3-linux_x86_64.whl
+pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_msgs_py-<version>-py3-none-any.whl
+pip install https://github.com/ZettaScaleLabs/hiroz/releases/download/v<version>/hiroz_py-<version>-0humble-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
 ```
 
 !!! tip
